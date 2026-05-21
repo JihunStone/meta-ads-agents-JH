@@ -1,0 +1,8 @@
+# OMX runtime state/logs are local session artifacts.
+.omx/
+
+# Common OS/editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
